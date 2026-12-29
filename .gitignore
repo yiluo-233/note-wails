@@ -1,0 +1,19 @@
+# Wails / Go build artifacts
+build/bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Frontend dependencies & build
+frontend/node_modules/
+frontend/dist/
+frontend/src/wailsjs/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.eslintcache
